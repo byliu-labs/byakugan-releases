@@ -1,0 +1,39 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ByakuganMenu</title>
+        <item>
+            <title>0.0.1</title>
+            <pubDate>Wed, 09 Dec 2026 10:38:55 +0000</pubDate>
+            <sparkle:version>0.0.1</sparkle:version>
+            <sparkle:shortVersionString>0.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<h3>Byakugan Monitor 0.0.1</h3><ul>
+<li>fix(monitor): scrub real fleet identifiers from screenshot fixtures before public release</li>
+<li>feat(release): publish the Sparkle feed via GitHub Pages + repo-scoped deploy key</li>
+<li>feat(monitor): commit Sparkle SUPublicEDKey; record completed owner setup</li>
+<li>fix(pkg): never write inside the user's home as root in install-monitor-user</li>
+<li>feat(monitor): Sparkle 2 in-app auto-updates for ByakuganMenu.app (Issue #10)</li>
+<li>monitor: CPU saturation alone is DEGRADED host-compute, not CRITICAL</li>
+<li>test(classifier): CPU saturation alone must not be CRITICAL host-compute (red-first)</li>
+<li>monitor: alert toggles govern messages only; critical host-compute pages; verdict outranks missing samples</li>
+<li>test(monitor): red-first regressions for lease release, critical host-compute paging, no-sample rating</li>
+<li>fleet deploy: fail on broken extract, keep valid signatures, preflight GUI session</li>
+<li>feat(monitor): polish popover/settings UX, add close button, experience ratings, explicit alert triggers, and visual QA harness</li>
+<li>fix(monitor): allow raw-IPv4 SPKI-pinned beacon TLS under macOS ATS and add fleet deploy script</li>
+<li>monitor: lenient peer-enum decoding, DIRECT (P2P) label, clear HW/SW badge on idle</li>
+<li>beacon: report the cap hbbr enforces, reject unusable caps, normalize echoed enums</li>
+<li>feat(monitor): add HW/SW codec detection, observed egress IP, pipeline overhead, and configurable relay caps</li>
+<li>Fix B1 CI runner, B7 zero-python3 postinstall helper, and ops/rollback hardening</li>
+<li>Fix B2-B5 alert/pause blockers and harden Swift probe loop, baseline, and token store</li>
+<li>Fix B6 redeploy restart/signal race and harden beacon lease/rate/rollback bounds</li>
+<li>Automate remote beacon deploy, device token provisioning, live SPKI pin sync, and friend runbook</li>
+<li>PR C (T3b, T4b, T6): Add CEO scorecard/redacted diagnostics/PeerLauncher, unified .pkg monitor integration, and CI</li>
+<li>PR B (T3a, T4a, T5): Add ByakuganCore MVP, ByakuganMenu app, and opt-in RustDesk 1.5.3 telemetry patch</li>
+<li>PR A (T1-T2): Add shared protocol contract and Go byakugan-beacon sidecar</li>
+</ul>
+]]></description>
+            <enclosure url="https://byliu-labs.github.io/byakugan-releases/ByakuganMenu-0.0.1-macos.zip" length="3119572" type="application/octet-stream" sparkle:edSignature="Ea0XawAHKPHdjifAsvoZnLx9UBaVceba5sfKyDbAHKcSKZz8pfFYJxlnbtP+BcnBsmKS5q8ORBEI4cAo9lGgBg=="/>
+        </item>
+    </channel>
+</rss>
