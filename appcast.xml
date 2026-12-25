@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>ByakuganMenu</title>
+        <item>
+            <title>0.0.7</title>
+            <pubDate>Fri, 25 Dec 2026 06:45:58 +0000</pubDate>
+            <sparkle:phasedRolloutInterval>86400</sparkle:phasedRolloutInterval>
+            <sparkle:version>0.0.7</sparkle:version>
+            <sparkle:shortVersionString>0.0.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://byliu-labs.github.io/byakugan-releases/ByakuganMenu-0.0.7-macos.zip" length="4225968" type="application/octet-stream" sparkle:edSignature="+CO+eGIW4iQI18Rp37bI3IWS4h7Asd5SNrbKazQPwTYVMv9UHVaScbhgii1ayevhSePLVpInY+etALyxQBRfCQ=="/>
+        </item>
+    </channel>
+</rss>

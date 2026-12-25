@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+     xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:byakugan="https://byliu-labs.github.io/byakugan-releases/ns">
+  <channel>
+    <title>Byakugan Managed RustDesk Updates (arm64)</title>
+    <language>en</language>
+    <item>
+      <title>Managed RustDesk 1.5.3-b2</title>
+      <pubDate>Wed, 16 Dec 2026 14:52:55 +0000</pubDate>
+      <sparkle:version>1.5.3-b2</sparkle:version>
+      <sparkle:shortVersionString>1.5.3-b2</sparkle:shortVersionString>
+      <byakugan:arch>arm64</byakugan:arch>
+      <byakugan:minMonitorVersion>0.0.3</byakugan:minMonitorVersion>
+      <byakugan:sha256>c64dfcee510383da0be9a69fd8bcec965877434ddb3637fec8dfde3071a98603</byakugan:sha256>
+      <byakugan:expectedCertSha1>0791b041faf3bd78b254ccf146ddc3d8b57b4516</byakugan:expectedCertSha1>
+      <enclosure
+        url="https://byliu-labs.github.io/byakugan-releases/rustdesk/RustDesk-managed-1.5.3-b2-arm64.zip"
+        length="31516807"
+        type="application/octet-stream"
+        sparkle:edSignature="Vdd6viu+fOlZmTcq4/msJUyJRQaB13qEqAVnLWgEjsiELieS+zCVJrJUh6HbJJoPur8g4kAWOW5x1sXqhRNjDg==" />
+    </item>
+  </channel>
+</rss>
